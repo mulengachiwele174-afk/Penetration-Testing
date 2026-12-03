@@ -307,11 +307,10 @@ All screenshots are redacted to remove client identity, personal data and creden
   <img src="https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/34cf7300d858bb046a1f9dc2287789690271b686/image/reports.png?raw=true" alt="Penetration test report summary" width="80%">
 </p>
 ## Project Report
-**[Download the Week 4 Project Report](https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/4e728dcffe7ce09eb04ac4397553f3eb49d60389/Mediroza_Penetration_Test_Report.pdf)**
-
-**[Download the Mediroza Penetration Test Report](https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/6f4552a35959c2cff0ba9417091eeef7dac848ec/Mediroza_Penetration_Test_Report%20.pdf)**
 
 **[Download the Mediroza Penetration Test Report](https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/ef996dac0ea92bfc0199555dd06af4fbefa5f663/Mediroza_Penetration_Test_Report%20.pdf)**
+
+
 
 ## About the Author
 
