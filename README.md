@@ -311,6 +311,8 @@ All screenshots are redacted to remove client identity, personal data and creden
 
 **[Download the Mediroza Penetration Test Report](https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/6f4552a35959c2cff0ba9417091eeef7dac848ec/Mediroza_Penetration_Test_Report%20.pdf)**
 
+**[Download the Mediroza Penetration Test Report](https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/ef996dac0ea92bfc0199555dd06af4fbefa5f663/Mediroza_Penetration_Test_Report%20.pdf)**
+
 ## About the Author
 
 **Mulenga Chiwele**
