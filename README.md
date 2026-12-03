@@ -248,6 +248,18 @@ graph LR
 All screenshots are redacted to remove client identity, personal data and credentials.
 
 <p align="center">
+  <img src="https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/5cd2199a52efb7c3a45c43e4d417cc13535ab30d/image/sql%20injection%203.png?raw=true" alt="SQL injection" width="80%">
+</p>
+
+<p align="center">
+  <img src="https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/5cd2199a52efb7c3a45c43e4d417cc13535ab30d/image/passwrd%20hash%201.png?raw=true" alt="Password hash" width="80%">
+</p>
+
+<p align="center">
+  <img src="https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/5cd2199a52efb7c3a45c43e4d417cc13535ab30d/image/password%201%20crack.png?raw=true" alt="Password cracking" width="80%">
+</p>
+
+<p align="center">
   <img src="https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/6519a350e1ce87c89e19e2a31ebfc0717b498f90/image/ene%203.png?raw=true" alt="Encryption analysis output" width="80%">
 </p>
 
@@ -294,7 +306,6 @@ All screenshots are redacted to remove client identity, personal data and creden
 <p align="center">
   <img src="https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/34cf7300d858bb046a1f9dc2287789690271b686/image/reports.png?raw=true" alt="Penetration test report summary" width="80%">
 </p>
-
 ## Project Report
 **[Download the Week 4 Project Report](https://github.com/mulengachiwele174-afk/Penetration-Testing/blob/4e728dcffe7ce09eb04ac4397553f3eb49d60389/Mediroza_Penetration_Test_Report.pdf)**
 
